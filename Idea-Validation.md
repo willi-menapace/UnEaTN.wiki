@@ -18,6 +18,14 @@ Ciò che è emerso è che l'esigenza di programmare in maniera intelligente la p
 
 Sappiamo che gli utenti tipicamente tendono a stancarsi a fornire dati. Abbiamo così pensato ad un sistema che permettesse di coinvolgere quante più persone possibile per più tempo possibile. Partendo dal presupposto che il caffè per gli studenti è come la benzina per le macchine abbiamo deciso di organizzare mensilmente delle estrazioni di tessere per il caffè del bar universitario. Questa estrazione si baserà su una classifica e prevede di agevolare quelle persone le quali hanno contribuito maggiormente a migliorare l'applicazione. Abbiamo inoltre scritto una mail all'Opera Universitaria spiegando loro la nostra idea e chiedendo loro se in cambio di valutazioni qualitative della mensa avessero voluto prendere parte alla nostra applicazione fornendoci una qualche agevolazione per le tessere dei caffè. Purtroppo però, come previsto, non sono interessati in quanto hanno già dei metodi attraverso i quali ottenere dei dati significativi sul servizio da loro fornito.
 
+# How Might We...
+
+Abbiamo individuato due idee per poter rendere ancora più efficiente la pausa pranzo degli studenti.
+
+La prima idea prevede di organizzare dei gruppi per poter effettuare ordinazioni da JustEat. Questa applicazione richiede quasi sempre una certa spesa minima per poter prendere l'ordinazione (spesa che tipicamente non viene raggiunta da un singolo individuo) e inoltre facendo dei gruppi può essere possibile non pagare le spese di asporto stesse.
+
+Una seconda idea è quella di trovare delle persone residenti vicino all'università che, in cambio di un piccolo compenso volto a coprire le spese e di un po' di compagnia, preparino il pranzo agli studenti.
+
 # Conclusione
 
 I questionari e le interviste ci hanno motivato a voler realizzare la nostra idea e siamo convinti del fatto che questa porterà notevoli vantaggi.
