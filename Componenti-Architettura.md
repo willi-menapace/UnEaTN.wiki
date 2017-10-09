@@ -6,11 +6,13 @@ Gli utenti della nostra applicazione potranno interfacciarsi ad essa attraverso 
 
 Per poter realizzare dei prototipi per le nostre interfacce utilizzeremo invisionAPP.
 
-Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Il bot telegram verrà realizzato per mezzo di ...
+Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Il bot telegram verrà realizzato per mezzo di ... Per poter creare delle conversazioni tra utente e bot utilizzeremo le api API.AI.
 
 Lato back-end ciò che utilizzeremo per poter eseguire il codice JavaScript sul server sarà il framework Node.js che ci consentirà di ricevere le richieste provenienti dal front-end e di gestirle. Per poter far interfacciare il bot telegram con Node.js utilizzeremo ...
 
 Il database verrà realizzato attraverso MongoDB. 
+
+Per la parte di machine learning che ci consentirà, sulla base dei dati forniti dagli utenti, di generare grafici relativi all'attesa in mensa utilizzeremo Python3.
 
 # Architettura
 
