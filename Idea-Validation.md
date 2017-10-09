@@ -13,6 +13,10 @@ Consapevoli del fatto che un questionario, per quanto utile, non potesse essere 
 - "Cosa incide nella tua scelta di mangiare in un dato luogo piuttosto che in un altro?"
 Ciò che è emerso è che l'esigenza di programmare in maniera intelligente la pausa pranzo è sentita dalla maggior parte degli studenti.
 
+# Opera Universitaria
+
+Sappiamo che gli utenti tipicamente tendono a stancarsi a fornire dati. Abbiamo così pensato ad un sistema che permettesse di coinvolgere quante più persone possibile per più tempo possibile. Partendo dal presupposto che il caffè per gli studenti è come la benzina per le macchine abbiamo deciso di organizzare mensilmente delle estrazioni di tessere per il caffè del bar universitario. Questa estrazione si baserà su una classifica e prevede di agevolare quelle persone le quali hanno contribuito maggiormente a migliorare l'applicazione. Abbiamo inoltre scritto una mail all'Opera Universitaria spiegando loro la nostra idea e chiedendo loro se in cambio di valutazioni qualitative della mensa avessero voluto prendere parte alla nostra applicazione. Purtroppo però, come previsto, hanno già dei metodi attraverso i quali ottenere dei dati significativi sul servizio da loro fornito.
+
 # Conclusione
 
 I questionari e le interviste ci hanno motivato a voler realizzare la nostra idea e siamo convinti del fatto che questa porterà notevoli vantaggi.
