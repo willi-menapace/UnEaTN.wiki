@@ -11,6 +11,7 @@ Per prima cosa abbiamo deciso di creare un google form con alcune domande piutto
 Consapevoli del fatto che un questionario, per quanto utile, non potesse essere esaustivo abbiamo deciso di fare di più. Abbiamo quindi deciso di iniziare a parlare con altri studenti universitari e abbiamo fatto loro domande generali quali:
 - "Come organizzi le tue pause pranzo?"
 - "Cosa incide nella tua scelta di mangiare in un dato luogo piuttosto che in un altro?"
+
 Ciò che è emerso è che l'esigenza di programmare in maniera intelligente la pausa pranzo è sentita dalla maggior parte degli studenti.
 
 # Opera Universitaria
