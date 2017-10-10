@@ -2,8 +2,8 @@
 La presentazione sarà divisa in due parti principali.
 
 ## Presentazione Prodotto
-* Introduzione del problema che abbiamo riscontrato e di come il nostro prodotto tenti di risolverlo.
-* Presentazione del target del nostro prodotto e dei suoi interessi.
+* Spiegazione del problema/bisogno riscontrato e del modo in cui la nostra applicazione tenta di soddisfarlo.
+* Presentazione del target della nostra applicazione e dei suoi interessi.
 * Breve introduzione sull'architettura generale dell'applicazione.
 * Illustrazione dettagliata delle singole componenti e delle loro interazioni.
 
