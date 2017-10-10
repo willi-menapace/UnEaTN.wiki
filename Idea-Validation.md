@@ -8,6 +8,10 @@ Per prima cosa abbiamo deciso di creare un google form con alcune domande piutto
 
 ![](https://github.com/LucaZanella/ciao/blob/master/grafico_preferenzamensa.jpg)
 
+![](https://github.com/LucaZanella/ciao/blob/master/grafico_motivazionecibodacasa.jpg)
+
+![](https://github.com/LucaZanella/ciao/blob/master/grafico_considerazioneattesa.jpg)
+
 # Interviste
 
 Consapevoli del fatto che un questionario, per quanto utile, non potesse essere esaustivo abbiamo deciso di fare di più. Abbiamo quindi deciso di iniziare a parlare con altri studenti universitari e abbiamo fatto loro domande generali quali:
