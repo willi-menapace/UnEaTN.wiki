@@ -1,4 +1,3 @@
-# Activity Planning
 In base al numero degli sviluppatori del team suddividiamo il progetto in diverse macroattività assegnando ad esse un peso che si riferisce alla quantità di lavoro da svolgere, ovviamente se un'attività richiede più tempo le assegneremo più sviluppatori. I componenti del team che fanno parte di diverse attività comunque interagiscono tra loro tramite una project management application (!!!!!link alla pagina wiki delle strategia di comunicazione!!!!!!!!!)
 
 Activity planning:
