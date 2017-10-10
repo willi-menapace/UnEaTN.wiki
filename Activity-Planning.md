@@ -20,7 +20,7 @@ Prevede lo sviluppo di algoritmi di machine learning eseguendo quindi il trainin
 
 ## 4. Database
 Il ruolo consiste sia nella progettazione e creazione di una base di dati, sia nell'interazione con essa. Chi si occupa di questa attività dovrà quindi occuparsi del relativo popolamento con i dati forniti dall'utente. 
-Si dovrà inoltre creare un interfaccia che agevola l'interazione al database per lo sviluppo delle varie features del progetto, essa consiste nell'implementazione di un layer node di conseguenza si dovrà quindi interagire con il server.
+Si dovrà inoltre creare un interfaccia che agevola l'interazione al database, si dovrà quindi implementare un layer node.
 
 ## 5.Framework Node
 L'attività riguarda la gestione del server node creandone la sua struttura base e implementando le funzionalità a supporto del resto dell'applicazione
