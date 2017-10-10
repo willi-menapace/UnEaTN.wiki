@@ -8,9 +8,15 @@ Per prima cosa abbiamo deciso di creare un google form con alcune domande piutto
 
 ![](https://github.com/LucaZanella/ciao/blob/master/grafico_preferenzamensa.jpg)
 
+Da questo grafico è possibile notare che la motivazione principale per cui le persone preferiscono una data mensa è perchè l'attesa è inferiore.
+
 ![](https://github.com/LucaZanella/ciao/blob/master/grafico_motivazionecibodacasa.jpg)
 
+Da quest'altro grafico invece si evince che buona parte di coloro i quali si portano il cibo da casa lo fanno perchè impiegano meno tempo.
+
 ![](https://github.com/LucaZanella/ciao/blob/master/grafico_considerazioneattesa.jpg)
+
+Infine qui si evidenzia che la stra grande maggioranza delle persone tiene in considerazione l'attesa per decidere quando e dove mangiare.
 
 # Interviste
 
