@@ -6,7 +6,7 @@ A Povo è possibile scegliere fra 3 diversi tipi di mensa. Ciascuna di queste è
 
 Per prima cosa abbiamo deciso di creare un google form con alcune domande piuttosto generali volte a comprendere quali siano i fattori che gli utenti della mensa tengono maggiormente in considerazione per poter decidere quando e dove mangiare. Abbiamo quindi creato delle simpatiche locandine, volte ad attirare l'attenzione degli studenti e posizionate in luoghi strategici, contenenti un qr indirizzato al nostro form. Ciò che è emerso è che, oltre alla qualità e al prezzo del cibo, gli utenti cercano di scegliere in quale mensa mangiare in relazione all'attesa. 
 
-![](C:\Users\luca\Desktop\Luca\Università\3° Anno\1° Semestre\Ingegneria del software 2\Progetto\grafico_preferenzamensa.jpg)
+![](https://github.com/LucaZanella/ciao/blob/master/grafico_preferenzamensa.jpg)
 
 # Interviste
 
