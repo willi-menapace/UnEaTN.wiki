@@ -16,8 +16,13 @@ Per la parte di machine learning che ci consentirà, sulla base dei dati forniti
 
 # Architettura
 
-Per realizzare la nostra applicazione vogliamo rendere le cose il più modulare possibile. Quando un utente vorrà ottenere 
-dei dati relativi all'attesa in mensa potrà inviare una richiesta per mezzo della pagina web o del bot Telegram. All'interno di Node avremo una classe la quale si occuperà di effettuare il dispatch di ciascuna singola richiesta individuando una classe handler che dovrà occuparsi di soddisfarla. Successivamente questa richiesta verrà elaborata da parte di una sorta di filtro che si occuperà di verificare la correttezza della stessa. Nel caso in cui la richiesta non sia corretta allora all'utente verrà riportato un messaggio di errore. Nel caso invece in cui la richiesta sia corretta allora la corrispondente classe handler potrà essere eseguita. L'handler andrà dunque ad interfacciarsi al database per mezzo di una classe che incapsula i principali metodi getter/setter, elaborerà una risposta e la fornirà all'interfaccia da cui proviene la richiesta. Il database da cui l'handler otterrà di volta in volta i dati, verrà aggiornato mediante un algoritmo di machine learning che si occupa di realizzare i grafici di attesa sulla base dei dati inseriti periodicamente da parte degli utenti.
+Per realizzare la nostra applicazione vogliamo rendere le cose il più modulare possibile. 
+
+Quando un utente vorrà ottenere dei dati relativi all'attesa in mensa potrà inviare una richiesta per mezzo della pagina web o del bot Telegram. 
+
+All'interno di Node avremo una classe la quale si occuperà di effettuare il dispatch di ciascuna singola richiesta individuando una classe handler che dovrà occuparsi di soddisfarla. Successivamente questa richiesta verrà elaborata da parte di una sorta di filtro che si occuperà di verificare la correttezza della stessa. Nel caso in cui la richiesta non sia corretta allora all'utente verrà riportato un messaggio di errore. Nel caso invece in cui la richiesta sia corretta allora la corrispondente classe handler potrà essere eseguita. L'handler andrà dunque ad interfacciarsi al database per mezzo di una classe che incapsula i principali metodi getter/setter, elaborerà una risposta e la fornirà all'interfaccia da cui proviene la richiesta. 
+
+Il database da cui l'handler otterrà di volta in volta i dati, verrà aggiornato mediante un algoritmo di machine learning che si occupa di realizzare i grafici di attesa sulla base dei dati inseriti periodicamente da parte degli utenti.
 
 
 
