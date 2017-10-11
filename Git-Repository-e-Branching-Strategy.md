@@ -10,8 +10,8 @@ La strategia di branching adottata per il repository e' basata su Gitflow. Una d
 
 ![Branching model](http://nvie.com/img/git-model@2x.png)
 
-Come variazione in caso di bug presenti sul branch development ma non presenti su master, cioe' bug di una versione di sviluppo non ancora rilasciata verra' aperto un ramo issue partendo da development e gestiti in maniera analoga ai feature branches.
-Gli issue branches aperti hanno nome issue-<issueid> dove issueid corrisponde all'id associato alla issue in fase di fix presente nel bug tracker.
+Come variazione in caso di bug presenti sul branch development ma non presenti su master, cioe' bug di una versione di sviluppo non ancora rilasciata verra' aperto un ramo bugfix partendo da development e gestiti in maniera analoga ai feature branches.
+I bugfix branches aperti hanno nome bugfix-<issueid> dove issueid corrisponde all'id associato alla issue in fase di fix presente nell'issue tracker.
 
 # Pull requests
 
