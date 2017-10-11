@@ -1,1 +1,1 @@
-Welcome to the UniEaTn wiki!
+Welcome to the UnEATn wiki!
