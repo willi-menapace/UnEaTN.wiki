@@ -7,9 +7,9 @@ I dati necessari per il funzionamento dell'applicazione vengono raccolti diretta
 
 # Features dettagliate
 ## Previsioni code
+* Previsione attesa corrente nelle varie mense
 * Grafici settimanali delle code previste in una data mensa
 * Grafici comparativi delle code nelle varie mense per un certo giorno
-* Previsione attesa in coda data mensa e data di arrivo
 * Web application per visualizzazione previsioni
 * REST API per ottenimento previsioni
 * Bot Telegram per ottenimento previsioni con query sia in linguaggio naturale che tramite comandi
