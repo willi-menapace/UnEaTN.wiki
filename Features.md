@@ -6,6 +6,8 @@ L'applicazione permette di consultare grafici settimanali dei tempi di attesa pr
 I dati necessari per il funzionamento dell'applicazione vengono raccolti direttamente dagli utenti tramite crowdsourcing incentivato da ricompense come buoni per il bar universitario oppure dalle webcam presenti nelle mense attraverso servizi di face recognition.
 
 # Features dettagliate
+Un elenco dettagliato delle features dell'applicazione sotto forma di user stories puo' essere consultato nella sezione issues del progetto GitHub. Si riportano qui per convenienza le features principali.
+
 ## Previsioni code
 * Previsione attesa corrente nelle varie mense
 * Grafici settimanali delle code previste in una data mensa
