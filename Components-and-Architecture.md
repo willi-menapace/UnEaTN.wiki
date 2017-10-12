@@ -24,5 +24,7 @@ All'interno di Node avremo una classe la quale si occuperà di effettuare il dis
 
 Il database da cui l'handler otterrà di volta in volta i dati, verrà aggiornato mediante un algoritmo di machine learning che si occupa di realizzare i grafici di attesa sulla base dei dati inseriti periodicamente da parte degli utenti.
 
+![FlowOfRequesteAndResponse](https://github.com/LucaZanella/SE2/blob/master/ReqResFlow.jpg)
+
 
 
