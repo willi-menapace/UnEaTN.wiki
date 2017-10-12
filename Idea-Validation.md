@@ -6,15 +6,15 @@ A Povo è possibile scegliere fra 3 diversi tipi di mensa. Ciascuna di queste è
 
 Per prima cosa abbiamo deciso di creare un google form con alcune domande piuttosto generali volte a comprendere quali siano i fattori che gli utenti della mensa tengono maggiormente in considerazione per poter decidere quando e dove mangiare. Abbiamo quindi creato delle simpatiche locandine, volte ad attirare l'attenzione degli studenti e posizionate in luoghi strategici, contenenti un qr indirizzato al nostro form. Ciò che è emerso è che, oltre alla qualità e al prezzo del cibo, gli utenti cercano di scegliere in quale mensa mangiare in relazione all'attesa. 
 
-![](https://github.com/LucaZanella/ciao/blob/master/grafico_preferenzamensa.jpg)
+![DiagrammaConsiderazioneMensa](https://github.com/LucaZanella/SE2/blob/master/diagramma_considerazionemensa.png)
 
 Da questo grafico è possibile notare che la motivazione principale per cui le persone preferiscono una data mensa è perchè l'attesa è inferiore.
 
-![](https://github.com/LucaZanella/ciao/blob/master/grafico_motivazionecibodacasa.jpg)
+![DiagrammaMotivazioneCiboDaCasa](https://github.com/LucaZanella/SE2/blob/master/diagramma_cibodacasa.png)
 
 Da quest'altro grafico invece si evince che buona parte di coloro i quali si portano il cibo da casa lo fanno perchè impiegano meno tempo.
 
-![](https://github.com/LucaZanella/ciao/blob/master/grafico_considerazioneattesa.jpg)
+![DiagrammaConsiderazioneAttesa](https://github.com/LucaZanella/SE2/blob/master/diagramma_considerazioneattesa.png)
 
 Infine qui si evidenzia che la stra grande maggioranza delle persone tiene in considerazione l'attesa per decidere quando e dove mangiare.
 
