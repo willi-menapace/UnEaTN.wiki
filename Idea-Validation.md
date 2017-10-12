@@ -18,6 +18,16 @@ Da quest'altro grafico invece si evince che buona parte di coloro i quali si por
 
 Infine qui si evidenzia che la stra grande maggioranza delle persone tiene in considerazione l'attesa per decidere quando e dove mangiare.
 
+Queste sono le locandine che abbiamo appeso in giro per l'università
+
+![LocandinaCodaLenta](https://github.com/LucaZanella/SE2/blob/master/Flyer%20SE2%20Coda%20Lenta%20CMYK.png)
+
+![LocandinaLinuxShell](https://github.com/LucaZanella/SE2/blob/master/Flyer%20SE2%20Linux%20Shell%20BN.png)
+
+![LocandinaInRealizzazione](https://github.com/LucaZanella/SE2/blob/master/Flyer%20SE2%20Locandina%20Realizzazione%20CMYK.png)
+
+![LocandinaShutUpAndScan](https://github.com/LucaZanella/SE2/blob/master/Flyer%20SE2%20Shut%20Up%20And%20Scan%20CMYK.png)
+
 # Interviste
 
 Consapevoli del fatto che un questionario, per quanto utile, non potesse essere esaustivo abbiamo deciso di fare di più. Abbiamo quindi deciso di iniziare a parlare con altri studenti universitari e abbiamo fatto loro domande generali quali:
