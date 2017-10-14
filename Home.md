@@ -1,1 +1,13 @@
-Welcome to the UnEATn wiki!
+Benvenuto nella Wiki di UniEATn!
+
+Qui puoi trovare le pagine principali
+
+* [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Features)
+* [Validazione idea](https://github.com/XNightHawk/SE2/wiki/Idea-Validation)
+* [Acceptance Strategy](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
+* [Struttura Demo](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
+
+* [Architettura e componenti usati](https://github.com/XNightHawk/SE2/wiki/Components-and-Architecture)
+* [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
+* [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
+* [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
