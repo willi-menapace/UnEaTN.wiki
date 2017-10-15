@@ -6,7 +6,7 @@ Gli utenti della nostra applicazione potranno interfacciarsi ad essa attraverso 
 
 Per poter realizzare dei prototipi per le nostre interfacce abbiamo utilizzato photoshop.
 
-Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Per poter invece dare dinamicità alla pagina web utilizzeremo JavaScript. Per quanto riguarda il bot telegram utilizzeremo le api API.AI per poter creare le conversazioni tra utenti e applicazione.
+Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Per poter invece dare dinamicità alla pagina web utilizzeremo JavaScript. Per quanto riguarda il bot Telegram utilizzeremo le api di Telegram stesso per poterlo configurare, mentre per poter gestire le conversazioni tra utenti e applicazione utilizzeremo Dialogflow.
 
 Lato back-end ciò che utilizzeremo per poter eseguire il codice JavaScript sul server sarà il framework Node.js. In particolare utilizzeremo il framework Express per il routing delle richieste provenienti dal front end. All'interno di Node.js andremo anche a generare il codice per far interfacciare la pagina web e il bot telegram con l'applicazione.
 
