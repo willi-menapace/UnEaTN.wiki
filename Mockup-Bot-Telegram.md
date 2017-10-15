@@ -8,7 +8,7 @@ Tramite il bot l'utente potrà ottenere le previsioni sui tempi di attesa delle 
 
 Gli utilizzatori più esperti potranno utilizzare i comandi dedicati per una maggiore efficienza.
 
-INSERIRE SCREENSHOT
+![](https://i.imgur.com/RTCY307.jpg)
 
 Inoltre gli utenti avranno la possibilità di contribuire a migliorare la nostra applicazione inviando dati relativi ai tempi di attesa nella varie mense, per tale operazione saranno creati degli appositi comandi.
 
