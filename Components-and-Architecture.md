@@ -6,7 +6,7 @@ Gli utenti della nostra applicazione potranno interfacciarsi ad essa attraverso 
 
 Per poter realizzare dei prototipi per le nostre interfacce abbiamo utilizzato photoshop.
 
-Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Per poter invece dare dinamicità alla pagina web utilizzeremo JavaScript. Per quanto riguarda il bot telegram utilizzeremo le API.AI per poter creare le conversazioni tra utenti e applicazione.
+Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Per poter invece dare dinamicità alla pagina web utilizzeremo JavaScript. Per quanto riguarda il bot telegram utilizzeremo le api API.AI per poter creare le conversazioni tra utenti e applicazione.
 
 Lato back-end ciò che utilizzeremo per poter eseguire il codice JavaScript sul server sarà il framework Node.js. In particolare utilizzeremo il framework Express per il routing delle richieste provenienti dal front end. All'interno di Node.js andremo anche a generare il codice per far interfacciare la pagina web e il bot telegram con l'applicazione.
 
@@ -20,7 +20,7 @@ Per realizzare la nostra applicazione vogliamo rendere le cose il più modulare 
 
 Quando un utente vorrà ottenere dei dati relativi all'attesa in mensa potrà inviare una richiesta per mezzo della pagina web o del bot Telegram. 
 
-All'interno di Node avremo una classe la quale si occuperà di effettuare il dispatch di ciascuna singola richiesta individuando una classe handler che dovrà occuparsi di soddisfarla. Successivamente questa richiesta verrà elaborata da parte di una sorta di filtro che si occuperà di verificare la correttezza della stessa. Nel caso in cui la richiesta non sia corretta allora all'utente verrà riportato un messaggio di errore. Nel caso invece in cui la richiesta sia corretta allora la corrispondente classe handler potrà essere eseguita. L'handler andrà dunque ad interfacciarsi al database per mezzo di una classe che incapsula i principali metodi getter/setter, elaborerà una risposta e la fornirà all'interfaccia da cui proviene la richiesta. 
+All'interno di Node avremo una classe la quale si occuperà di effettuare il dispatch di ciascuna singola richiesta individuando una classe handler che dovrà occuparsi di soddisfarla. Successivamente questa richiesta verrà elaborata da parte di una sorta di filtro che si occuperà di verificare la correttezza della stessa. Nel caso in cui la richiesta non sia corretta allora all'utente verrà riportato un messaggio di errore. Nel caso invece in cui la richiesta sia corretta, la corrispondente classe handler potrà essere eseguita. L'handler andrà dunque ad interfacciarsi al database per mezzo di una classe che incapsula i principali metodi getter/setter, elaborerà una risposta e la fornirà all'interfaccia da cui proviene la richiesta. 
 
 Il database da cui l'handler otterrà di volta in volta i dati, verrà aggiornato mediante un algoritmo di machine learning che si occupa di realizzare i grafici di attesa sulla base dei dati inseriti periodicamente da parte degli utenti.
 
