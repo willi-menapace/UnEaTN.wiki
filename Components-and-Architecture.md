@@ -4,15 +4,15 @@ Gli utenti della nostra applicazione potranno interfacciarsi ad essa attraverso 
 - una pagina web
 - un bot Telegram
 
-Per poter realizzare dei prototipi per le nostre interfacce utilizzeremo photoshop.
+Per poter realizzare dei prototipi per le nostre interfacce abbiamo utilizzato photoshop.
 
-Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Il bot telegram verrà realizzato per mezzo di ... Per poter creare delle conversazioni tra utente e bot utilizzeremo le api API.AI.
+Lato front-end utilizzeremo HTML5 e CSS per rispettivamente strutturare il contenuto e modificare lo stile della nostra pagina web. Per poter invece dare dinamicità alla pagina web utilizzeremo JavaScript. Per quanto riguarda il bot telegram utilizzeremo le API.AI per poter creare le conversazioni tra utenti e applicazione.
 
-Lato back-end ciò che utilizzeremo per poter eseguire il codice JavaScript sul server sarà il framework Node.js. In particolare utilizzeremo il framework Express per il routing delle richieste provenienti dal front end. Per poter far interfacciare il bot telegram con Node.js utilizzeremo ...
+Lato back-end ciò che utilizzeremo per poter eseguire il codice JavaScript sul server sarà il framework Node.js. In particolare utilizzeremo il framework Express per il routing delle richieste provenienti dal front end. All'interno di Node.js andremo anche a generare il codice per far interfacciare la pagina web e il bot telegram con l'applicazione.
 
-Il database verrà realizzato attraverso MongoDB. 
+Il database verrà realizzato attraverso MySQL. 
 
-Per la parte di machine learning che ci consentirà, sulla base dei dati forniti dagli utenti, di costruire grafici relativi all'attesa in mensa utilizzeremo Python3, in particolare come librerie esterne utilizzeremo sklearn e la libreria per la base di dati.
+Per la parte di machine learning che ci consentirà, sulla base dei dati forniti dagli utenti, di costruire grafici relativi all'attesa in mensa utilizzeremo Python3. In particolare come librerie esterne utilizzeremo sklearn e la libreria per la base di dati.
 
 # Architettura
 
