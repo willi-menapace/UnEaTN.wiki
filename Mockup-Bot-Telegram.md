@@ -22,7 +22,7 @@ Inoltre gli utenti avranno la possibilità di contribuire a migliorare la nostra
 Comando:
 "/submit mensa tempoAttesa" invia una segnalazione indicando il tempo di attesa per una determinata mensa.
 
-<img src="https://i.imgur.com/ZAjri41.jpg" height=800px align=center>
+<img src="https://i.imgur.com/mGXuse1.jpg" height=800px align=center>
 
 Saranno inoltre disponibili comandi aggiuntivi per visualizzare schermate informative:
 * "/help" visualizza un messaggio di aiuto che indica come utilizzare il bot.
