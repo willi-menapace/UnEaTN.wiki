@@ -1,20 +1,29 @@
-L'utente finale utilizzerà l'applicativo per conoscere, data una fascia oraria, quando e in quale mensa potrà mangiare ottimizzando i tempi di coda. <br>
-L'utente potrà usufruire dei servizi forniti dal software tramite due interfacce:
+L'utente finale utilizzerà l'applicativo per conoscere, data una fascia oraria, quando e in quale mensa potrà mangiare ottimizzando i tempi di coda. Potrà usufruire dei servizi forniti dal software tramite due interfacce:
 
-## Telegram
-L'utente aprirà l'app di messaggistica "Telegram", cercherà il bot "unEATn" e una volta trovato, dopo aver inviato il comando "/start" inizierà a porre delle domande in linguaggio natura riguardo la coda in mensa al bot, il quale risponderà con i relativi dati. <br>
-L'utilizzatore, essendo ora di pranzare vuole sapere quanto dovrà attendere in una determinata mensa prima di poter mangiare dunque formulerà al bot la seguente domanda:
-<p>"Quanta coda c'è alla mensa di Povo 0?
-<p>Gli viene quindi fornita l'attesa attuale per quella mensa:
-<p> "Al momento ci sono 15 minuti di coda a Povo 0."
-<p> Un altro utente invece, avendo a disposizione soltanto un'ora di pausa pranzo vuole sapere l'ora precisa e in quale mensa è più conveniente pranzare, dunque invece di formulare la domanda in linguaggio normale, invia il seguente comando predefinito al bot:
-<p> "/bestTime 12:00 - 1:00"
-<p> Il bot quindi soddisferà la richiesta mostrando dove e quando l'attesa per mangiare è minima:
-<p> "Al pasto lesto, alle 12:34 potrai pranzare dopo 7 minuti di coda"
-<p> recandosi quindi in quella mensa in quel determinato orario, l'utente si accorge che il dato fornito dall'applicazione non era del tutto corretto, ha dovuto infatti attendere 15 minuti! Decide quindi di segnalare l'effettiva attesa al bot, tuttavia non conosce il comando che gli permette di contribuire all'aggionamento dei dati, chiede quindi la lista di tutti i comandi al bot digitando:
-<p> /help
-<p> cercherà tra la lista il comando interessato che sarà:
-<p> "/submit <nome_mensa> <attesa>
-<p> Ora quindi può procedere fornendo il nuovo dato:
-<p> "/submit pasto lesto 10 mim"
+## Telegram - Bot
+Accedendo all'app "Telegram" e cercando "unEATn" comparirà subito un messaggio dal Bot con una descrizione generale dell'applicativo.<br>
+Digitando il comando "/start" si potrà quindi accedere ai servizi dell'applicazione. Si formuleranno domande in linguaggio naturale o si lanceranno comandi specifici e il Bot risponderà con i relativi dati. <br> Di seguito delle tipiche domande in linguaggio naturale con le relative risposte: <br>
+
+- Quanta coda c'è a Povo 0?   -->   Al momento ci sono 15 minuti di coda a Povo 0
+- Quanto bisogna attendere al Pasto Lesto alle ore 13:00? --> Al Pasto Lesto ci saranno 10 minuti di coda alle ore 13:00
+- Come la coda a Povo 1 venerdì alle ore 12:00? --> Venerdì alle ore 12:00 a Povo 1 ci saranno 2 minuti di coda.
+
+Utilizzando i comandi si potrà utilizzare in modo più completo l'applicazione, inviando il specifico comando il bot risponderà con l'informazione interessata. Qui una lista di comandi con la relativa risposta generata dal Bot:
+- /wait Povo 0 
+  <br> - Al momento ci sono 10 minuti di coda a Povo 0
+- /wait Pasto Lesto 12/08/2017 12:30 
+  <br> - il 12/08/2017 alle ore 12:30 al Pasto Lesto ci saranno 20 minuti di coda
+- /bestTime 11:45 - 14:00 
+  <br> - In questa fascia oraria gli orari con meno coda nelle varie mense sono i seguenti:
+  <br> - Povo 0: 12:15
+  <br> - Povo 1: 11.45
+  <br> - Pasto lesto: 12:30
+- /submit Povo 1 30 minuti
+  <br> - Grazie per la segnalazione!
+- /help
+  <br> - il bot risponderà con un messaggio di aiuto che indicherà come utilizzare il bot, esso conterrà inoltre la lista completa dei comandi concessi con la relativa spiegazione
+- /classifica
+  <br> - Si potrà visualizzare la classifica dei contributors maggiormente attivi
+
+
 
