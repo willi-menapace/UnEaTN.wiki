@@ -1,5 +1,0 @@
-![](http://domexsystems.com/uneatn/img/Ph_Home_m.png)
-![](http://domexsystems.com/uneatn/img/Ph_Comparative_m.png)
-![](http://domexsystems.com/uneatn/img/Ph_Week_m.png)
-![](http://domexsystems.com/uneatn/img/Ph_SignUp_m.png)
-![](http://domexsystems.com/uneatn/img/Ph_QRScan_m.png)
