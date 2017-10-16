@@ -25,6 +25,7 @@ Utilizzando i comandi si potrà utilizzare in modo più completo l'applicazione,
 - /classifica
   <br> - Si potrà visualizzare la classifica dei contributors maggiormente attivi
 ## Sito Web
-Aprendo il sito "www.unEATn.it" comparirà una pagina che presenterà la situazione attuale delle code nelle varie mense offrendo la possibilità, cliccando sull'icona della telecamera, di consultare il fotogramma corrente della relativa webcam posta in prossimità della coda.
-- 
+Scansionando i qr presenti sulle locandine e volantini pubblicizzanti l'applicazione, comparirà sul browser del dispositivo una pagina dove verrà descritto in breve il progetto. Da questa pagina si potrà scegliere tramite due pulsanti se consultare i dati o contribuire all'aggiornamento di essi. 
+- Premendo su "Consulta dati mense" si aprirà la home page del sito che presenterà la situazione attuale delle code nelle varie mense offrendo la possibilità, cliccando sull'icona della telecamera, di vedere il fotogramma corrente della relativa webcam posta in prossimità della coda. Da questa pagina, premendo "Grafico comparativo" e selezionando un giorno della settimana si potrà osservare l'andamento della coda delle varie mense in un'unica immagine, premendo invece su "Grafico settimanale" e selezionando tramite apposito pulsante la determinata mensa, si potrà consultare il grafico dell'attesa riferito alla settimana corrente.
+- Premendo su "Partecipa al progetto", verranno fornite indicazioni dettagliate riguardo al contributo che si può fornire per migliorare l'applicazione e, tramite un apposito pulsante sarà possibile collegarsi dal browser al Bot di Telegram, si aprirà quindi automaticamente l'applicazione di messaggistica potendosi così interfacciare al Bot.
 
