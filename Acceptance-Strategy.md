@@ -24,6 +24,7 @@ Utilizzando i comandi si potrà utilizzare in modo più completo l'applicazione,
   <br> - il bot risponderà con un messaggio di aiuto che indicherà come utilizzare il bot, esso conterrà inoltre la lista completa dei comandi concessi con la relativa spiegazione
 - /classifica
   <br> - Si potrà visualizzare la classifica dei contributors maggiormente attivi
-
-
+## Sito Web
+Aprendo il sito "www.unEATn.it" comparirà una pagina che presenterà la situazione attuale delle code nelle varie mense offrendo la possibilità, cliccando sull'icona della telecamera, di consultare il fotogramma corrente della relativa webcam posta in prossimità della coda.
+- 
 
