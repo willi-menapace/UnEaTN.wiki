@@ -7,6 +7,8 @@ Qui puoi trovare le pagine principali
 * [Acceptance Strategy](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
 * [Struttura Demo](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
 
+* [Mockup Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Mockup-Bot-Telegram)
+* [Mockup Sito Web](https://github.com/XNightHawk/SE2/wiki/Mockup-Sito-Web)
 * [Architettura e componenti usati](https://github.com/XNightHawk/SE2/wiki/Components-and-Architecture)
 * [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
 * [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
