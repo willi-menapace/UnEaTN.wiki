@@ -29,7 +29,7 @@ A differenza del grafico comparativo, viene mostrato il flusso per una sola mens
 
 <img src="http://domexsystems.com/uneatn/img/Ph_Week_m.png" height=800px align=center>
 
-## Partecipa al Progetto (WiP)
+## Partecipa al Progetto
 Questa pagina servirà come breve spiegazione per chi desidererà collaborare e contribuire alla raccolta dati al fine di migliorare il servizio di previsione.
 Da questa pagina sarà possibile raggiungere, tramite un link, la pagina di download di Telegram nei rispettivi App Store di Google ed Apple. Qualora fosse già installato, un pulsante farà aprire direttamente l'applicazione raggiungendo la conversazione con il Bot.
 
