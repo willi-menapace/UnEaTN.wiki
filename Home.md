@@ -1,4 +1,4 @@
-Benvenuto nella Wiki di UniEATn!
+Benvenuto nella Wiki di unEATn!
 
 Qui puoi trovare le pagine principali
 
