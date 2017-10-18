@@ -1,3 +1,5 @@
+![unEATn Logo](http://domexsystems.com/uneatn/img/Wiki_Logo.png)
+
 Benvenuto nella Wiki di unEATn!
 
 Qui puoi trovare le pagine principali
