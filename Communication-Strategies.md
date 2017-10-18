@@ -18,7 +18,7 @@ Le milestone sono dei traguardi intermedi nello sviluppo del software. Nel caso 
 ![](https://github.com/ST4CK-LP/SE2/blob/master/5.png)
 
 ## Waffle e comunicazione
-Con waffle i vari issue vengono disposti in una bacheca e suddivisi in base ad etichette e milestone. Da waffle inoltre è possibile vedere chiaramente chi sono i membri assegnati ad un determinato issue.
+Con [Waffle](https://waffle.io/XNightHawk/SE2) i vari issue vengono disposti in una bacheca e suddivisi in base ad etichette e milestone. Da waffle inoltre è possibile vedere chiaramente chi sono i membri assegnati ad un determinato issue.
 ![](https://github.com/ST4CK-LP/SE2/blob/master/6.png)
 All’interno della pagina di ogni issue è possibile scrivere dei commenti e di conseguenza comunicare riguardo ad un singolo issue rendendo la comunicazione molto ordinata.
 ![](https://github.com/ST4CK-LP/SE2/blob/master/7.png)
