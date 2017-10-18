@@ -5,7 +5,7 @@ Un bot di telegram è un modo semplice di permettere all'utente di interagire co
 Tramite il bot l'utente potrà ottenere le previsioni sui tempi di attesa delle varie mense semplicemente scrivendo un messaggio in linguaggio naturale che verrà poi processato dal bot, questo punta a fornire una modalità di interazione semplice, in modo che anche gli utenti alle prime armi siano in grado di utilizzarla facilmente.
 I messaggi in linguaggio naturale sono frasi del tipo:
 * "Quanta coda c'è a Povo 0?"
-* "Come l'attesa in mensa al Pasto Lesto alle 13?"
+* "Quant'è l'attesa in mensa al Pasto Lesto alle 13?"
 * "Quanto bisogna attendere il Venerdi alle 12 a Povo 1?"
 
 <img src="https://i.imgur.com/rZdqUbJ.jpg" height=800px align=center>
