@@ -1,5 +1,7 @@
 <img src="http://domexsystems.com/uneatn/img/Wiki_Logo.png" width=300px align=left>
 
+<br>
+
 Benvenuto nella Wiki di unEATn!
 
 Qui puoi trovare le pagine principali
