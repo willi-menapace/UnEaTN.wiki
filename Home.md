@@ -15,3 +15,13 @@ Qui puoi trovare le pagine principali
 * [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
 * [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
 * [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
+
+Componenti:
+
+* Lorenzo Chini
+* Daniele Giuliani (178978)
+* Simone Lorengo
+* Willi Menapace (177919)
+* Lorenzo Pilati
+* Giuliano Turri (180063)
+* Luca Zanella (180075)
