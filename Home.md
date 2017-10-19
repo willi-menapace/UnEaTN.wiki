@@ -18,10 +18,10 @@ Qui puoi trovare le pagine principali
 
 Componenti:
 
-* Lorenzo Chini
+* Lorenzo Chini (181809)
 * Daniele Giuliani (178978)
-* Simone Lorengo
+* Simone Lorengo (181835)
 * Willi Menapace (177919)
-* Lorenzo Pilati
+* Lorenzo Pilati (180712)
 * Giuliano Turri (180063)
 * Luca Zanella (180075)
