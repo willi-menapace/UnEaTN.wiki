@@ -1,0 +1,7 @@
+Come previsto dalla metodologia scrum lo sviluppo viene organizzato secondo sprint.
+
+# Sprint 1, 5 Novembre - 19 Novembre
+
+Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari al funzionamento dell'applicazione.
+
+* **Machine learning** realizzazione di tutti gli script principali per la generazione di previsioni, il plotting dei risultati, l'interfacciamento con il database e la generazione dei dati iniziali da inserire nel database.
