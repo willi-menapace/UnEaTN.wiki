@@ -3,6 +3,7 @@ Il repository Git e' accessibile tramite il seguente url `https://github.com/XNi
 
 Cartelle top level:
 * **docs** contiene documentazione relativa al progetto
+* **queue_prediction** codice per la generazione di previsioni
 * Aggiungere in base alle esigenze
 
 # Branching strategy
