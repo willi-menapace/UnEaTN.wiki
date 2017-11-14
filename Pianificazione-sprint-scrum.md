@@ -5,3 +5,4 @@ Come previsto dalla metodologia scrum lo sviluppo viene organizzato secondo spri
 Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari al funzionamento dell'applicazione.
 
 * **Machine learning** realizzazione di tutti gli script principali per la generazione di previsioni, il plotting dei risultati, l'interfacciamento con il database e la generazione dei dati iniziali da inserire nel database.
+* **Back-end** realizzazione di tutte le classi necessarie per la gestione delle richieste principali provenienti dall'interfaccia Web, dal bot telegram e dalle API. 
