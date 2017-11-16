@@ -2,12 +2,14 @@
 
 Benvenuto nella Wiki di unEATn!
 
-Qui puoi trovare le pagine principali
+# Vision
 
 * [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Features)
 * [Validazione idea](https://github.com/XNightHawk/SE2/wiki/Idea-Validation)
 * [Acceptance Strategy](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
 * [Struttura Demo](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
+
+# Progettazione e pianificazione
 
 * [Mockup Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Mockup-Bot-Telegram)
 * [Mockup Sito Web](https://github.com/XNightHawk/SE2/wiki/Mockup-Sito-Web)
@@ -15,9 +17,13 @@ Qui puoi trovare le pagine principali
 * [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
 * [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
 * [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
+* [Pianificazione sprint scrum](https://github.com/XNightHawk/SE2/wiki/Pianificazione-sprint-scrum)
+
+# Documentazione tecnica
+
 * [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
 
-Componenti:
+# Componenti
 
 * Lorenzo Chini (181809)
 * Daniele Giuliani (178978)
