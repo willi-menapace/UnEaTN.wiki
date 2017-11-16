@@ -15,6 +15,7 @@ Qui puoi trovare le pagine principali
 * [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
 * [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
 * [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
+* [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
 
 Componenti:
 
