@@ -10,4 +10,7 @@ Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari 
 * **Database** Missing
 * **Bot Telegram** Missing
 
+## Risultati
+* **Machine learning** Sono stati realizzati gli script previsti a inizio sprint. Sono state realizzate delle routine di test per le varie componenti. Nonostante cio' sono stati evidenziati dei bugs nella libreria dagli altri team.
+
 # Sprint 2, 20 Novembre - 4 Dicembre
