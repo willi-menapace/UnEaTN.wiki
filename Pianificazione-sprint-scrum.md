@@ -8,7 +8,7 @@ Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari 
 * **Back-end** realizzazione di tutte le classi necessarie per la gestione delle richieste principali provenienti dall'interfaccia Web, dal bot telegram e dalle API. 
 * **Front-end** Missing
 * **Database** Missing
-* **Bot Telegram** Missing
+* **Bot Telegram** realizzazione di tutte le componenti principali per il funzionamento del bot: configurazione del bot, parser dei comandi, libreria di interazione node con le API, modulo interazione Dialogflow.
 
 ## Risultati
 * **Machine learning** Sono stati realizzati gli script previsti a inizio sprint. Sono state realizzate delle routine di test per le varie componenti. Nonostante cio' sono stati evidenziati dei bugs nella libreria dagli altri team.
