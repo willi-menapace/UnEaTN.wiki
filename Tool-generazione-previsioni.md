@@ -37,6 +37,7 @@ Accetta i seguenti parametri:
 * --variance
 * --measures_age_limit
 * --prevision_interval
+* --user_base
 * --show_plots
 * --dburl
 * --dbname
@@ -56,6 +57,7 @@ Viene richiamata tramite il parametro --help
 * **--end_day**	giorno in cui terminare la simulazione di utilizzo del sistema in modalita' popolazione database
 * **--daily_measures**	numero di misurazioni da simulare per ciascun giorno e ciascuna mensa in modalita' popolazione database
 * **--variance** varianza per le misurazioni generate in modalita' popolazione database
+* **--user_base** numero di utenti da simulare in modalita' popolazione database
 * **--predict**	attiva la modalita' di generazione previsioni
 * **--prevision_day** giorno per cui generare la previsione di ciascuna mensa in modalita' previsione
 
