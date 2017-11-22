@@ -23,6 +23,9 @@ Benvenuto nella Wiki di unEATn!
 
 * [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
 
+# Waffle
+* [Il nostro waffle](https://waffle.io/XNightHawk/SE2)
+
 # Componenti
 
 * Lorenzo Chini (181809)
