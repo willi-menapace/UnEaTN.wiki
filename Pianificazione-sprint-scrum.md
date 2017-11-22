@@ -14,6 +14,7 @@ Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari 
 * **Machine learning** Sono stati realizzati gli script previsti a inizio sprint. Sono state realizzate delle routine di test per le varie componenti. Nonostante cio' sono stati evidenziati dei bugs nella libreria dagli altri team.
 * **Back-end** Sono state realizzate le classi per effettuare il routing delle richieste provenienti dall'interfaccia web, dal bot telegram e dalle api e sono state realizzate le classi per poter processare le principali richieste. 
 * **Front-end** Sono state realizzate tutte le pagine e tutte le funzionalità previste. Sono stati realizzati inoltre dei casi di test emulando un backend fittizio.
+* **Database** Il database previsto è stato realizzato, inoltre sono state implementate tutte le funzionalità che ne permettono l'accesso.
 * **Bot Telegram** Sono state realizzate le componenti principali per il funzionamento del bot, i file di configurazione, parser dei comandi, libreria di interazione node con le API, manca ancora l'integrazione con il modulo di dialogflow.
 
 # Sprint 2, 20 Novembre - 4 Dicembre
