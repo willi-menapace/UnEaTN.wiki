@@ -11,7 +11,7 @@ Activity planning:
 
 ## 1. Bot 
 ### Lorenzo Chini (Booker1996), Daniele Giuliani (daniele122008)
-L'attività prevede sia la configurazione del Bot che la gestione delle relative richieste tramite server node (Daniele Giuliani). Il Bot dovrà anche essere in grado di interagire in linguaggio naturale attraverso Dialgflow  (ex "API.AI")(Lorenzo Chini).
+L'attività prevede sia la configurazione del Bot che la gestione delle relative richieste tramite server node (Daniele Giuliani). Il Bot dovrà anche essere in grado di interagire in linguaggio naturale attraverso Dialgflow  (ex "API.AI") (Lorenzo Chini).
 Si dovrà fare in modo che l'accesso da parte dell'utente finale ai dati e alle funzionalità dell'applicativo sia più intuitivo possibile.
 
 ***
