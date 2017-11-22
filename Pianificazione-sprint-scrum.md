@@ -12,6 +12,6 @@ Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari 
 
 ## Risultati
 * **Machine learning** Sono stati realizzati gli script previsti a inizio sprint. Sono state realizzate delle routine di test per le varie componenti. Nonostante cio' sono stati evidenziati dei bugs nella libreria dagli altri team.
-* **Back-end** Sono state realizzate le classi per effettuare il routing delle richieste proveniente dall'interfaccia web, dal bot telegram e dalle api e sono state realizzate le classi per poter processare le principali richieste. 
+* **Back-end** Sono state realizzate le classi per effettuare il routing delle richieste provenienti dall'interfaccia web, dal bot telegram e dalle api e sono state realizzate le classi per poter processare le principali richieste. 
 
 # Sprint 2, 20 Novembre - 4 Dicembre
