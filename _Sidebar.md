@@ -18,3 +18,7 @@
 # Documentazione tecnica
 
 * [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
+
+# Waffle
+
+* [Il nostro waffle](https://waffle.io/XNightHawk/SE2)
