@@ -18,6 +18,7 @@
 # Documentazione tecnica
 
 * [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
+* [Architettura script machine learning](https://github.com/XNightHawk/SE2/wiki/Architettura-script-machine-learning)
 
 # Waffle
 
