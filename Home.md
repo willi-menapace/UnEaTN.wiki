@@ -22,6 +22,7 @@ Benvenuto nella Wiki di unEATn!
 # Documentazione tecnica
 
 * [Tool generazione previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-generazione-previsioni)
+* [Architettura script machine learning](https://github.com/XNightHawk/SE2/wiki/Architettura-script-machine-learning)
 
 # Waffle
 * [Il nostro waffle](https://waffle.io/XNightHawk/SE2)
