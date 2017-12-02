@@ -2,6 +2,11 @@
 
 Benvenuto nella Wiki di unEATn!
 
+# Prova l'applicazione
+
+L'applicazione e' accessibile all'indirizzo [uneatn.herokuapp.com](http://uneatn.herokuapp.com/).
+Ricordati di provare anche il nostro [bot Telegram](https://telegram.me/uneatn_bot)!
+
 # Vision
 
 * [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Features)
