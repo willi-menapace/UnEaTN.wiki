@@ -30,6 +30,7 @@ Ricordati di provare anche il nostro [bot Telegram](https://telegram.me/uneatn_b
 * [Architettura script machine learning](https://github.com/XNightHawk/SE2/wiki/Architettura-script-machine-learning)
 * [Architettura Heroku](https://github.com/XNightHawk/SE2/wiki/Architettura-Heroku)
 * [Architettura Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Architettura-Bot-Telegram)
+* [Architettura Back-end](https://github.com/XNightHawk/SE2/wiki/Architettura-Back-end)
 
 # Waffle
 * [Il nostro waffle](https://waffle.io/XNightHawk/SE2)
