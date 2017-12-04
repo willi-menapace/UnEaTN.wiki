@@ -10,8 +10,8 @@ Visto che sia il backend che il bot telegram devono essere in grado di comunicar
 Questo fattore ha complicato notevolmente il modo in cui viene caricata l'applicazione su heroku visto che è possibile effettuare il push di branch della repository git.
 Per non dovere quindi dividere il codice in due repository git e avere quindi duplicazione di documentazione e possibili inconsistenze è stato creato un script bash che permetta di effettuare il push su heroku in maniera semplice e trasparente agli sviluppatori.
 
-## Script heroku_start.sh
-Lo script heroku_start.sh si occupa creare le due applicazioni heroku che eseguiranno il codice.
+## Script heroku_setup.sh
+Lo script heroku_setup.sh si occupa creare le due applicazioni heroku che eseguiranno il codice.
 L'architettura deei processi delle applicazioni è la seguente:
 * Applicazione 1
   * Script per la generazione delle previsioni
