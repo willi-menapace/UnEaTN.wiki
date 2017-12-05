@@ -26,7 +26,8 @@
 * [Architettura Heroku](https://github.com/XNightHawk/SE2/wiki/Architettura-Heroku)
 * [Architettura Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Architettura-Bot-Telegram)
 * [Architettura Back-end](https://github.com/XNightHawk/SE2/wiki/Architettura-Back-end)
+* [Architettura Front-end](https://github.com/XNightHawk/SE2/wiki/Architettura-Front-end)
 
 # Waffle
 
-* [Il nostro waffle](https://waffle.io/XNightHawk/SE2)
+* [Il nostro Waffle](https://waffle.io/XNightHawk/SE2)
