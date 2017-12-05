@@ -17,8 +17,8 @@ Utilizzando i comandi si potrà utilizzare in modo più completo l'applicazione,
   <br> - lesto -- Miglior orario: 11:45 Tempo di attesa: 1
   <br> - povo0 -- Miglior orario: 11:45 Tempo di attesa: 1
   <br> - povo1 -- Miglior orario: 11:45 Tempo di attesa: 2
-- /submit Povo 1 30 minuti
-  <br> - Grazie per la segnalazione!
+- /submit povo1 30
+  <br> - Grazie per il tuo contributo!
 - /help
   <br> - il bot risponderà con un messaggio di aiuto che indicherà come utilizzare il bot, esso conterrà inoltre la lista completa dei comandi concessi con la relativa spiegazione
 
