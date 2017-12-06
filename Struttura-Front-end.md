@@ -1,1 +1,1 @@
-Architettura Front end
+Le funzionalità del front-end sono suddivise su un totale di 7 pagine.
