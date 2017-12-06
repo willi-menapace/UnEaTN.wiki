@@ -12,7 +12,7 @@ Per non dovere quindi dividere il codice in due repository git e avere quindi du
 
 ## Script heroku_setup.sh
 Lo script heroku_setup.sh si occupa creare le due applicazioni heroku che eseguiranno il codice.
-L'architettura deei processi delle applicazioni è la seguente:
+L'architettura dei processi delle applicazioni è la seguente:
 * Applicazione 1
   * Script per la generazione delle previsioni
   * Backend dell'applicazione
