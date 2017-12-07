@@ -27,6 +27,7 @@
 * [Architettura Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Architettura-Bot-Telegram)
 * [Architettura Back-end](https://github.com/XNightHawk/SE2/wiki/Architettura-Back-end)
 * [Struttura Front-end](https://github.com/XNightHawk/SE2/wiki/Struttura-Front-end)
+* [Api](https://github.com/XNightHawk/SE2/wiki/Api)
 
 # Waffle
 
