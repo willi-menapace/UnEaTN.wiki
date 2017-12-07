@@ -1,4 +1,4 @@
-[![unEATn Logo](http://domexsystems.com/uneatn/img/Wiki_Logo.min.png)](http://domexsystems.com/uneatn/img/Wiki_Logo.png)
+[![unEATn Logo](https://domexsystems.com/uneatn/02.%20Logo%20Graphics/PNG/UNEATN%20Logo%20Full%20Min.png)](https://domexsystems.com/uneatn/02.%20Logo%20Graphics/PNG/UNEATN%20Logo%20Full.png)
 
 Benvenuto nella Wiki di unEATn!
 
