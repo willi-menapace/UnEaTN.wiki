@@ -19,7 +19,8 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
   * Grafico comparativo ([vedi](http://uneatn.herokuapp.com/compChart))
   * QR ([vedi](http://uneatn.herokuapp.com/qr))
   * Partecipa al progetto ([vedi](http://uneatn.herokuapp.com/joinProject))
-* Realizzazione applicazione NodeJS per testing templates
+* Realizzazione applicazione NodeJS per testing templates con Express e BindJS
+* Ricerca e testing utilizzo di files statici con Express
 * Risoluzione problema passaggio array con bind causa scarsa documentazione
 * Testing passaggio dati formato JSON per passaggio array
 * Realizzazione ultimi templates di pagine web e grafiche necessarie
