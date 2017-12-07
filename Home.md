@@ -23,6 +23,7 @@ Ricordati di provare anche il nostro [bot Telegram](https://telegram.me/uneatn_b
 * [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
 * [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
 * [Pianificazione sprint scrum](https://github.com/XNightHawk/SE2/wiki/Pianificazione-sprint-scrum)
+* [Contribuzioni effettive](https://github.com/XNightHawk/SE2/wiki/Contribuzioni-effettive)
 
 # Documentazione tecnica
 
