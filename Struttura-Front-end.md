@@ -1,10 +1,11 @@
 Le funzionalità del front-end sono suddivise su un totale di 7 pagine.
 Lato server, le pagine sono memorizzate come template (.tpl) e verranno gestire dall'**HttpDispatcher**, attraverso il quale verrà anche eseguito il `bind` dei vari elementi dinamici delle pagine. Per ovviare il problema di passaggio di array, mal documentato da [BindJS](https://github.com/xavi-/bind-js), vengono passati dei JSON via testuale, che in seguito vengono interpretati via JavaScript. Per fornire dati al back end vengono realizzate richieste di tipo GET.
 
-* Le emoji sono fornite da [EmojiOne](https://www.emojione.com/). 
-* La grafica responsive è stata realizzata con l'ausilio di [Bootstrap](https://v4-alpha.getbootstrap.com/layout/grid/).
-* I simboli grafici sono ottenuti da [Zavoloklom Material Design Iconic Font](http://zavoloklom.github.io/material-design-iconic-font/icons.html).
+* Le emoji sono fornite da [EmojiOne](https://www.emojione.com/)
+* La grafica responsive è stata realizzata con l'ausilio di [Bootstrap](https://v4-alpha.getbootstrap.com/layout/grid/)
+* I simboli grafici sono ottenuti da [Zavoloklom Material Design Iconic Font](http://zavoloklom.github.io/material-design-iconic-font/icons.html)
 * I grafici sono stati realizzati con script [Anychart](http://anychart.com/)
+* Eventuali animazioni, sono state possibili grazie al CSS fornito da [Daneden Animate.css](https://github.com/daneden/animate.css)
 
 Tutte le pagine sono responsive e dotate di grafiche che rispettano le linee guida del material design.
 
@@ -43,8 +44,8 @@ URL Richiesta: /weekChart
 ## joinProject.tpl
 Al fine di migliorare le previsioni, sarà necessario che un numero sempre maggiore di utenti partecipi alla raccolta di dati, pertanto è stata realizzata una pagina ad-hoc che presenterà brevemente l'idea e renderà possibile il download di Telegram e il collegamento al nostro bot.
 In fondo alla pagina verranno mostrati due `buttons`:
-* **Scarica Telegram**: permetterà il reindirizzamento dinamico al proprio store o al sito per il download.
-* **Bot @uneatn**: link diretto al bot Telegram di unEATn.
+* **Scarica Telegram**: permetterà il reindirizzamento dinamico al proprio store o al sito per il download
+* **Bot @uneatn**: link diretto al bot Telegram di unEATn
 
 URL Richiesta: /joinProject
 
