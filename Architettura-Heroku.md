@@ -1,5 +1,3 @@
-# Architettura Heroku
-
 L'idea iniziale era quella di avere una singola applicazione heroku che eseguisse 3 processi:
 * Script per la generazione delle previsioni
 * Backend dell'applicazione
