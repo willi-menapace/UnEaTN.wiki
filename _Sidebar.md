@@ -13,9 +13,9 @@
 
 * [Mockup Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Mockup-Bot-Telegram)
 * [Mockup Sito Web](https://github.com/XNightHawk/SE2/wiki/Mockup-Sito-Web)
-* [Architettura e componenti usati](https://github.com/XNightHawk/SE2/wiki/Components-and-Architecture)
-* [Suddivisione compiti](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
-* [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Communication-Strategies)
+* [Componenti e Architetture](https://github.com/XNightHawk/SE2/wiki/Componenti-e-Architetture)
+* [Activity Planning](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
+* [Strategie di comunicazione](https://github.com/XNightHawk/SE2/wiki/Strategie-di-comunicazione)
 * [Git Repository e Branching Strategy](https://github.com/XNightHawk/SE2/wiki/Git-Repository-e-Branching-Strategy)
 * [Pianificazione sprint scrum](https://github.com/XNightHawk/SE2/wiki/Pianificazione-sprint-scrum)
 * [Contribuzioni effettive](https://github.com/XNightHawk/SE2/wiki/Contribuzioni-effettive)
