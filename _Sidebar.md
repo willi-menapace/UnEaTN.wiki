@@ -4,10 +4,10 @@
 
 # Vision
 
-* [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Features)
+* [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Descrizione-e-Features)
 * [Validazione idea](https://github.com/XNightHawk/SE2/wiki/Idea-Validation)
 * [Acceptance Strategy](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
-* [Struttura Presentazione](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
+* [Struttura Presentazione](https://github.com/XNightHawk/SE2/wiki/Struttura-Presentazione)
 
 # Progettazione e pianificazione
 
