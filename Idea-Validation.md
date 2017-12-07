@@ -1,5 +1,3 @@
-# Idea Validation
-
 A Povo è possibile scegliere fra 3 diversi tipi di mensa. Ciascuna di queste è più o meno frequentata e a causa dei tempi stretti della pausa pranzo molto spesso ci si ritrova a mangiare di corsa per non dover perdere minuti preziosi di lezione. All'interno del nostro gruppo abbiamo quindi sentito l'esigenza di cercare un rimedio che ci consentisse di programmare in maniera intelligente le nostre pause pranzo. Tuttavia non ci siamo limitati alle nostre di esigenze e così ci siamo dati da fare per comprendere se si trattasse di un problema comune. 
 
 # Questionario
