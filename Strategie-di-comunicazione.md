@@ -1,4 +1,3 @@
-# Strategie di comunicazione
 Essendo il progetto svolto da un team di 7 persone, sorge la necessità di trovare un buon metodo per comunicare ed organizzare il lavoro. La repository di GitHub è un ottimo mezzo per condividere le risorse e quindi per  avere sempre la versione aggiornata del progetto e poterne vedere i progressi fatti dagli altri membri del team di sviluppo.
 La repository GitHub è inoltre associabile ad una bacheca Waffle, che permette di avere una visione piuttosto immediata sul progetto, i vari compiti da svolgere o già svolti e quindi avere una visione generale molto chiara dell’andamento globale, oltre ad essere utile a comunicare con gli altri sviluppatori.
 
