@@ -1,0 +1,1 @@
+Per consultare la documentazione delle API accedere al seguente link: https://uneatn.docs.apiary.io/#reference
