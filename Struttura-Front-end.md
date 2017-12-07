@@ -20,7 +20,7 @@ Template realizzati:
 * **qr.tpl** - Pagina di presentazione dopo scansione QR
 * **error.tpl** - Pagina di errore
 
-Elementi statici realizzati
+Elementi statici realizzati:
 * **styles.css** - Foglio di stile principale
 
 ## home.tpl
