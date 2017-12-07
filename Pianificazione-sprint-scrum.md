@@ -1,6 +1,6 @@
 Come previsto dalla metodologia scrum lo sviluppo viene organizzato secondo sprint.
 
-# Sprint 1, 5 Novembre - 19 Novembre
+# Sprint 1 (5 Novembre - 19 Novembre)
 
 Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari al funzionamento dell'applicazione.
 
@@ -17,7 +17,7 @@ Primo sprint il cui obiettivo e' lo sviluppo di tutti i macro blocchi necessari 
 * **Database** Il database previsto è stato realizzato, inoltre sono state implementate tutte le funzionalità che ne permettono l'accesso.
 * **Bot Telegram** Sono state realizzate le componenti principali per il funzionamento del bot, i file di configurazione, parser dei comandi, libreria di interazione node con le API, manca ancora l'integrazione con il modulo di dialogflow.
 
-# Sprint 2, 20 Novembre - 4 Dicembre
+# Sprint 2 (20 Novembre - 4 Dicembre)
 
 Secondo sprint il cui obiettivo è completare le funzionalità sviluppate nel primo sprint, testarle e correggere i bug riscontrati.
 
