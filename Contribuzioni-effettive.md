@@ -4,8 +4,30 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 ## 1. Lorenzo Chini (Booker1996)
 ## 2. Daniele Giuliani (daniele122008)
 ## 3. Simone Lorengo (simonelorengo)
-* Studio realizzazione interfaccia Front end
-* Realizzazione loghi 
+* Realizzazione grafiche locandine per sondaggio
+  * Coda Lenta? ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/1.%20Flyer%20SE2%20Coda%20Lenta%20FOGRA39.pdf))
+  * In realizzazione... ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/2.%20Flyer%20SE2%20Locandina%20Realizzazione%20FOGRA39.pdf))
+  * Shut up and scan! ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/3.%20Flyer%20SE2%20Shut%20Up%20And%20Scan%20FOGRA39.pdf))
+* Realizzazione grafiche logo e motto
+  * unEATn - prima di mangiare, mensa ([vedi](https://domexsystems.com/uneatn/02.%20Logo%20Graphics/PDF/UNEATN%20Logo%20Full.pdf))
+* Progettazione struttura interfaccia front-end
+* Realizzazione mockup interfaccia front-end ([vedi](https://github.com/XNightHawk/SE2/wiki/Mockup-Sito-Web))
+* Ricerca e testing di librerie per la realizzazione di grafici
+* Realizzazione struttura responsive front-end comune e CSS ([vedi](http://uneatn.herokuapp.com/css/styles.css))
+* Realizzazione primi templates di pagine web front-end e grafiche necessarie
+  * Home ([vedi](http://uneatn.herokuapp.com/))
+  * Grafico comparativo ([vedi](http://uneatn.herokuapp.com/compChart))
+  * QR ([vedi](http://uneatn.herokuapp.com/qr))
+  * Partecipa al progetto ([vedi](http://uneatn.herokuapp.com/joinProject))
+* Realizzazione applicazione NodeJS per testing templates
+* Risoluzione problema passaggio array con bind causa scarsa documentazione
+* Testing passaggio dati formato JSON per passaggio array
+* Realizzazione ultimi templates di pagine web e grafiche necessarie
+  * Grafico settimanale ([vedi](http://uneatn.herokuapp.com/weekChart))
+  * Trova orario migliore ([vedi](http://uneatn.herokuapp.com/bestTime))
+  * Errore generico ([simula 404](http://uneatn.herokuapp.com/error), [simula 400](http://uneatn.herokuapp.com/bestTime?day=0&startTime=13:30&endTime=11:45))
+* Testing su altri browser e dispositivi
+* Bugfix
 ## 4. Willi Menapace (XNightHawk)
 ## 5. Lorenzo Pilati (ST4CK-LP)
 ## 6. Luca Zanella (LucaZanella)
