@@ -1,4 +1,3 @@
-# Struttura Presentazione
 La presentazione sarà divisa in due parti.
 
 ## Presentazione Prodotto
@@ -19,5 +18,5 @@ Nella seconda parte daremo una dimostrazione pratica delle funzionalità del pro
   * Con il pulsante "Trova orario migliore" dopo aver fornito un giorno e un range di orari, viene fornito l'orario migliore a cui andare a mangiare in ogni mensa.
   * L'ultimo pulsante "Partecipa al progetto" o "Contribuisci" permette di visualizzare una pagina di aiuto, che fornisce istruzioni su come inviare dati per migliorare l'applicazione.
 
-# Materiali Utilizzati
+### Materiali Utilizzati
 Durante la presentazione verranno utilizzati un computer ed un proiettore per mostrare l'interfaccia dell'applicazione e varie la presentazione stessa, inoltre verrà anche fatto uso di uno smartphone per presentare le funzionalità sviluppate su mobile.
