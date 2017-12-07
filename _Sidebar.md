@@ -7,7 +7,7 @@
 * [Descrizione e Features](https://github.com/XNightHawk/SE2/wiki/Features)
 * [Validazione idea](https://github.com/XNightHawk/SE2/wiki/Idea-Validation)
 * [Acceptance Strategy](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
-* [Struttura Demo](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
+* [Struttura Presentazione](https://github.com/XNightHawk/SE2/wiki/Speech-outline)
 
 # Progettazione e pianificazione
 
