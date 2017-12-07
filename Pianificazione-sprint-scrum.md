@@ -23,6 +23,6 @@ Secondo sprint il cui obiettivo è completare le funzionalità sviluppate nel pr
 
 * **Machine learning** Testing del codice, correzione bugs, miglioramento modello machine learning.
 * **Back-end** Aggiunta di classi API necessarie per il Bot Telegram, test accurato delle features implementate nello sprint 1 e conseguente correzione dei bug riscontrati.
-* **Front-end** Aggiunta della pagina per trovare l'orario migliore fornito un intervallo temporale, aggiunta la pagina di errore, perfezionamento grafico e correzione bugs.
+* **Front-end** Aggiunta della pagina per trovare l'orario migliore fornito un intervallo temporale, aggiunta la pagina di errore, perfezionamento grafico, test multiplo e correzione bugs.
 * **Database** ...
 * **Bot Telegram** Test delle funzionalità implementate tramite jest, debugging e reworking del codice, completamento dei metodi per effettuare l'accesso alle API RESTful, integrazione del modulo di interazione con DialogFlow.
