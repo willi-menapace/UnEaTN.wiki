@@ -1,4 +1,3 @@
-# Contribuzioni
 In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 
 ## 1. Lorenzo Chini (Booker1996)
