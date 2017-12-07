@@ -1,4 +1,3 @@
-# Architettura Bot Telegram
 Il bot telegram è diviso in componenti modulari che interagiscono tra loro al fine di implementare le funzionalità.
 Le componenti sono:
 * index.js
