@@ -26,7 +26,7 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
   * Grafico settimanale ([vedi](http://uneatn.herokuapp.com/weekChart))
   * Trova orario migliore ([vedi](http://uneatn.herokuapp.com/bestTime))
   * Errore generico ([simula 404](http://uneatn.herokuapp.com/error), [simula 400](http://uneatn.herokuapp.com/bestTime?day=0&startTime=13:30&endTime=11:45))
-* Testing su altri browser e dispositivi
+* Testing su altri browser e dispositivi dopo pubblicazione Heroku
 * Bugfix finale
 ## 4. Willi Menapace (XNightHawk)
 ## 5. Lorenzo Pilati (ST4CK-LP)
