@@ -29,6 +29,18 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 * Testing su altri browser e dispositivi dopo pubblicazione Heroku
 * Bugfix finale
 ## 4. Willi Menapace (XNightHawk)
+* Script per la generazione iniziale del database con mense, misurazioni utenti seguenti distribuzioni statistiche pseudo-casuali e previsioni.
+* Script per training e tuning rete neurale di generazione previsioni.
+* Script per la generazione quotidiana di previsioni.
+* Layer di accesso Python al database.
+* Casi di test parte machine learning.
+
+* Definizione iniziale architettura back end Node
+
+* Modello ER database.
+* Implementazione e hosting database di produzione, development e testing su server MySQL.
+
+* Gestione repository Github.
 ## 5. Lorenzo Pilati (ST4CK-LP)
 ## 6. Luca Zanella (LucaZanella)
 ## 7. Giuliano Turri (giulitu95)
