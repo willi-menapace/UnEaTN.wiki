@@ -58,6 +58,13 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 
 * Gestione repository Github.
 ## 5. Lorenzo Pilati (ST4CK-LP)
+* Realizzazione documentazione: 
+  * Strategie di Comunicazione ([vedi](https://github.com/XNightHawk/SE2/wiki/Strategie-di-Comunicazione))
+  * Architettura Database ([vedi](https://github.com/XNightHawk/SE2/wiki/Architettura-Database))
+* Progettazione database
+* Realizzazione del layer node per l'accesso al database
+* Progettazione e realizzazione librerie di testing per il layer d'accesso al database
+
 ## 6. Luca Zanella (LucaZanella)
 * Realizzazione documentazione: 
   * Idea Validation
