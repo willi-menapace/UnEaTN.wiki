@@ -1,15 +1,21 @@
 In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 
 ## 1. Lorenzo Chini (Booker1996)
+* Realizzazione mockup del bot Telegram.
+* Progettazione dell'architettura del bot Telegram.
+* Configurazione e generazione di frasi per il training di Dialogflow.
+* Progettazione e realizzazione del modulo che interagisce con Dialogflow per il riconoscimento del linguaggio naturale.
+* Integrazione del modulo con heroku.
+* Progettazione e realizzazione delle librerie di testing per il modulo di interazione con Dialogflow.
 ## 2. Daniele Giuliani (daniele122008)
-* Progettazione e realizzazione architettura bot telegram (con gestione delle varie interazioni con i diversi moduli).
+* Progettazione e realizzazione architettura bot Telegram (con gestione delle varie interazioni con i diversi moduli).
 * Realizzazione librerie node per accesso alle API RESTful.
 * Realizzazione libreria per il parsing dei comandi.
 * Progettazione e realizzazione script per effettuare il push su heroku.
 * Integrazione di tutta l'applicazione (composta dai diversi processi) con heroku.
 * Progettazione e realizzazione librerie di testing per la parte del bot telegram.
 * Realizzazione documentazione:
-  * Struttura presentazion
+  * Struttura presentazione
   * Architettura Bot Telegram
   * Architettura Heroku
 ## 3. Simone Lorengo (simonelorengo)
