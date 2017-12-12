@@ -66,4 +66,6 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 * Implementazione delle API.
 
 * Interfaccia back-end per richieste da telegram-bot.
+
+* Testing delle classi implementate
 * Integrazione con heroku
