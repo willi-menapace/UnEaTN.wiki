@@ -53,6 +53,16 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 * Gestione repository Github.
 ## 5. Lorenzo Pilati (ST4CK-LP)
 ## 6. Luca Zanella (LucaZanella)
+* Realizzazione documentazione: 
+  * Idea Validation
+  * Risultati Acceptance
+  * Componenti e Architettura
+  * Architettura Back-end
+* Definizione iniziale e successiva realizzazione architettura back end Node
+* Realizzazione modulo per il routing delle varie richieste
+* Realizzazione librerie back end Node per la gestione delle richieste proveniente dall'interfaccia web
+* Realizzazione casi di test per le librerie che si occupano delle richieste provenienti dall'interfaccia web
+* Realizzazione librerie per l'interfacciamento al database
 ## 7. Giuliano Turri (giulitu95)
 * Relizzazione grafiche locandine per sondaggio 
   * Linux Shell ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/4.%20Flyer%20SE2%20Linux%20Shell%20BN.pdf))
