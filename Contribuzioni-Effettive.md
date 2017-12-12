@@ -2,6 +2,16 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 
 ## 1. Lorenzo Chini (Booker1996)
 ## 2. Daniele Giuliani (daniele122008)
+* Progettazione e realizzazione architettura bot telegram (con gestione delle varie interazioni con i diversi moduli)
+* Realizzazione librerie node per accesso alle API RESTful
+* Realizzazione libreria per il parsing dei comandi
+* Progettazione e realizzazione script per effettuare il push su heroku
+* Integrazione di tutta l'applicazione composta dai diversi processi con heroku
+* Progettazione e realizzazione librerie di testing per la parte del bot telegram
+* Realizzazione documentazione
+  * Struttura presentazion
+  * Architettura Bot Telegram
+  * Architettura Heroku
 ## 3. Simone Lorengo (simonelorengo)
 * Realizzazione grafiche locandine per sondaggio
   * Coda Lenta? ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/1.%20Flyer%20SE2%20Coda%20Lenta%20FOGRA39.pdf))
