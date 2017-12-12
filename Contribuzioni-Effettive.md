@@ -44,8 +44,16 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 ## 5. Lorenzo Pilati (ST4CK-LP)
 ## 6. Luca Zanella (LucaZanella)
 ## 7. Giuliano Turri (giulitu95)
-* Relizzazione locandina per sondaggio.
-* Creazione documentazione Activity Planning e Acceptance Strategy.
-* Creazione docmentazione API.
+* Relizzazione grafiche locandine per sondaggio 
+  * Linux Shell [vedi](Relizzazione grafiche locandine per sondaggio)
+
+* Documentazione iniziale
+  * Activity Planning [vedi](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
+  * Acceptance Strategy [vedi](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
+
+* Documentazione API [vedi](https://uneatn.docs.apiary.io/#reference)
+
 * Implementazione delle API.
-* Interfaccia back-end per telegram-bot.
+
+* Interfaccia back-end per richieste da telegram-bot.
+* Integrazione con heroku
