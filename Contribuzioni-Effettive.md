@@ -60,7 +60,7 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
   * Architettura Back-end
 * Definizione iniziale e successiva realizzazione architettura back end Node
 * Realizzazione modulo per il routing delle varie richieste
-* Realizzazione librerie back end Node per la gestione delle richieste proveniente dall'interfaccia web
+* Realizzazione librerie back end Node per la gestione delle richieste provenienti dall'interfaccia web
 * Realizzazione casi di test per le librerie che si occupano delle richieste provenienti dall'interfaccia web
 * Realizzazione librerie per l'interfacciamento al database
 ## 7. Giuliano Turri (giulitu95)
