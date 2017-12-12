@@ -24,6 +24,7 @@
 # Documentazione tecnica
 
 * [Tool Generazione Previsioni](https://github.com/XNightHawk/SE2/wiki/Tool-Generazione-Previsioni)
+* [Architettura Database](https://github.com/XNightHawk/SE2/wiki/Architettura-Database)
 * [Architettura Script Machine Learning](https://github.com/XNightHawk/SE2/wiki/Architettura-Script-Machine-Learning)
 * [Architettura Heroku](https://github.com/XNightHawk/SE2/wiki/Architettura-Heroku)
 * [Architettura Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Architettura-Bot-Telegram)
