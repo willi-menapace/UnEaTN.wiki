@@ -45,13 +45,13 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 ## 6. Luca Zanella (LucaZanella)
 ## 7. Giuliano Turri (giulitu95)
 * Relizzazione grafiche locandine per sondaggio 
-  * Linux Shell [vedi](Relizzazione grafiche locandine per sondaggio)
+  * Linux Shell ([vedi](https://domexsystems.com/uneatn/01.%20Poll%20Flyer%20Graphics/PDF/4.%20Flyer%20SE2%20Linux%20Shell%20BN.pdf))
 
 * Documentazione iniziale
-  * Activity Planning [vedi](https://github.com/XNightHawk/SE2/wiki/Activity-Planning)
-  * Acceptance Strategy [vedi](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy)
+  * Activity Planning ([vedi](https://github.com/XNightHawk/SE2/wiki/Activity-Planning))
+  * Acceptance Strategy ([vedi](https://github.com/XNightHawk/SE2/wiki/Acceptance-Strategy))
 
-* Documentazione API [vedi](https://uneatn.docs.apiary.io/#reference)
+* Documentazione API ([vedi](https://uneatn.docs.apiary.io/#reference))
 
 * Implementazione delle API.
 
