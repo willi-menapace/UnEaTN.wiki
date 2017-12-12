@@ -35,6 +35,8 @@ Ricordati di provare anche il nostro [bot Telegram](https://telegram.me/uneatn_b
 * [Architettura Bot Telegram](https://github.com/XNightHawk/SE2/wiki/Architettura-Bot-Telegram)
 * [Architettura Back-end](https://github.com/XNightHawk/SE2/wiki/Architettura-Back-end)
 * [Struttura Front-end](https://github.com/XNightHawk/SE2/wiki/Struttura-Front-end)
+
+# Apiary
 * [API](https://github.com/XNightHawk/SE2/wiki/API)
 
 # Waffle
