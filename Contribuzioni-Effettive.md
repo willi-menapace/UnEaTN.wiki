@@ -75,6 +75,7 @@ In seguito le contribuzioni effettive al progetto di ogni membro del gruppo
 * Realizzazione modulo per il routing delle varie richieste
 * Realizzazione librerie back end Node per la gestione delle richieste provenienti dall'interfaccia web
 * Realizzazione casi di test per le librerie che si occupano delle richieste provenienti dall'interfaccia web
+* Realizzazione parziale libreria Node per operazioni sulle date
 * Realizzazione librerie per l'interfacciamento al database
 ## 7. Giuliano Turri (giulitu95)
 * Relizzazione grafiche locandine per sondaggio 
